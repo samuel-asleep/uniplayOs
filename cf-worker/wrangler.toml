@@ -1,3 +1,3 @@
-name = "uniplay-proxy"
+name = "uniplay"
 main = "index.js"
 compatibility_date = "2026-07-06"
